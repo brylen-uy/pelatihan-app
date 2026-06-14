@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/pelatihan-app/static/css/main.e76af8d2.css",
-    "main.js": "/pelatihan-app/static/js/main.0735c845.js",
+    "main.css": "/pelatihan-app/static/css/main.13897dfc.css",
+    "main.js": "/pelatihan-app/static/js/main.6a1bf795.js",
     "static/js/85.d89167c8.chunk.js": "/pelatihan-app/static/js/85.d89167c8.chunk.js",
     "static/js/860.8836c349.chunk.js": "/pelatihan-app/static/js/860.8836c349.chunk.js",
     "static/js/175.3770bc16.chunk.js": "/pelatihan-app/static/js/175.3770bc16.chunk.js",
@@ -16,8 +16,8 @@
     "static/media/bootstrap-icons.woff?": "/pelatihan-app/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
     "static/media/bootstrap-icons.woff2?": "/pelatihan-app/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
     "index.html": "/pelatihan-app/index.html",
-    "main.e76af8d2.css.map": "/pelatihan-app/static/css/main.e76af8d2.css.map",
-    "main.0735c845.js.map": "/pelatihan-app/static/js/main.0735c845.js.map",
+    "main.13897dfc.css.map": "/pelatihan-app/static/css/main.13897dfc.css.map",
+    "main.6a1bf795.js.map": "/pelatihan-app/static/js/main.6a1bf795.js.map",
     "85.d89167c8.chunk.js.map": "/pelatihan-app/static/js/85.d89167c8.chunk.js.map",
     "860.8836c349.chunk.js.map": "/pelatihan-app/static/js/860.8836c349.chunk.js.map",
     "175.3770bc16.chunk.js.map": "/pelatihan-app/static/js/175.3770bc16.chunk.js.map",
@@ -30,7 +30,7 @@
     "875.eaeded17.chunk.js.map": "/pelatihan-app/static/js/875.eaeded17.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.e76af8d2.css",
-    "static/js/main.0735c845.js"
+    "static/css/main.13897dfc.css",
+    "static/js/main.6a1bf795.js"
   ]
 }
